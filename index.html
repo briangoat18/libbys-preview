@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Libby's · Games, cards and collectibles in East Wareham</title>
+<meta name="description" content="Pokémon, Magic and Yu-Gi-Oh cards, video games, consoles and collectibles. Buy, sell and trade at 3065 Cranberry Hwy, East Wareham, MA.">
+<meta property="og:title" content="Libby's · Every era of play. One local shop.">
+<meta property="og:description" content="Games, cards and collectibles on Cranberry Highway in East Wareham, MA.">
+<meta property="og:image" content="img/collectibles.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23d0021b'/%3E%3Ctext x='32' y='46' font-family='Arial Black,Arial' font-weight='900' font-style='italic' font-size='40' fill='white' text-anchor='middle'%3EL%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#ffffff}
+a{color:#111111}a:hover{color:#000000}
+@keyframes dotIn{0%{transform:scale(0);opacity:0}25%{transform:scale(1);opacity:1}70%{transform:scale(1.8);opacity:1}100%{transform:scale(0);opacity:0}}
+@keyframes ringIn{0%{opacity:0;transform:scale(.3) rotate(0deg)}35%{opacity:1}85%{opacity:1}100%{opacity:0;transform:scale(1.6) rotate(600deg)}}
+@keyframes gather{0%{opacity:0;transform:translate(var(--x),var(--y)) scale(.6)}25%{opacity:1}100%{opacity:0;transform:translate(0,0) scale(1.4)}}
+@keyframes curtain{0%,80%{opacity:1}100%{opacity:0;visibility:hidden}}
+@keyframes flash{0%,100%{opacity:0}40%{opacity:1}}
+@keyframes logoIn{0%{opacity:0;transform:scale(1.2);filter:blur(14px);letter-spacing:.3em}100%{opacity:1;transform:none;filter:blur(0);letter-spacing:-.02em}}
+@keyframes rise{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+.dot{animation:dotIn 1.3s cubic-bezier(.2,.8,.2,1) both}
+.ring{animation:ringIn 2.1s cubic-bezier(.4,0,.2,1) .4s both}
+.spark{animation:gather 1.4s cubic-bezier(.5,0,.2,1) .6s both}
+.curtain{animation:curtain 2.6s linear both}
+.flash{animation:flash .8s ease-out 2.1s both}
+.logo{animation:logoIn 1s cubic-bezier(.2,.8,.2,1) 2.4s both}
+.up{animation:rise .7s cubic-bezier(.2,.8,.2,1) both}
+.tile{transition:transform .2s cubic-bezier(.2,.8,.2,1),border-color .2s,box-shadow .2s}
+.tile:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(0,0,0,.10)}
+.lift{transition:transform .2s cubic-bezier(.2,.8,.2,1)}
+.lift:hover{transform:translateY(-2px)}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #111111;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){.dot,.ring,.spark,.curtain,.flash{animation:none;opacity:0;visibility:hidden}.logo,.up{animation:none}}
+
+
+@media (max-width:600px){
+ #sell>div{padding:28px !important}
+ #visit>div{padding:28px !important}
+ #shelves{gap:10px !important}
+ #shelves .tile span[style*="font-size:17px"]{font-size:15px !important}
+ #shelves+div>div:first-child{padding:24px !important}
+ #shelves+div>div:last-child{height:220px !important}
+}
+.tile[aria-pressed="true"]{border-color:#d0021b !important}
+</style>
+</head>
+<body>
+<div style="font-family:'Inter Tight',Inter,system-ui,sans-serif;color:#111111;background:#ffffff;overflow-x:hidden">
+
+<!-- utility bar -->
+<div style="background:#111111;color:#ffffff;font-size:14px;font-weight:500">
+<div style="max-width:1240px;margin:0 auto;padding:10px 24px;display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;align-items:center">
+<span><span style="color:#ff5a66;font-weight:800">Holiday gifts</span> for every gamer and collector on your list</span>
+<span>Open daily 11 to 7 · 3065 Cranberry Hwy, East Wareham · <a href="tel:+15086900639" style="color:#ffffff">(508) 690 0639</a></span>
+</div>
+</div>
+
+<!-- header -->
+<header style="border-bottom:1px solid #e6e6e6;background:#ffffff">
+<div style="max-width:1240px;margin:0 auto;padding:16px 24px;display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center;justify-content:space-between">
+<div style="display:flex;align-items:center;gap:10px">
+<span style="display:inline-flex;align-items:center;gap:8px;background:#d0021b;color:#ffffff;border-radius:10px;padding:6px 14px 8px"><svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5" fill="none" stroke="#ffffff" stroke-width="3.5"></circle></svg><span style="font-size:26px;font-weight:900;letter-spacing:-.03em;line-height:1;font-style:italic">LIBBY’S</span></span><span style="font-weight:700;color:#555555;font-size:10px;letter-spacing:.3em;line-height:1.3;max-width:90px">RESTORATION STATION</span>
+</div>
+<nav aria-label="Main" style="display:flex;flex-wrap:wrap;gap:22px;font-size:15px;font-weight:600">
+<a href="#shelves" style="text-decoration:none">Pokémon</a>
+<a href="#shelves" style="text-decoration:none">Video games</a>
+<a href="#shelves" style="text-decoration:none">Consoles</a>
+<a href="#shelves" style="text-decoration:none">Collectibles</a>
+<a href="#sell" style="text-decoration:none;color:#d0021b">Sell to us</a>
+</nav>
+<div style="display:flex;gap:10px;align-items:center;flex:1 1 280px;max-width:420px">
+<label for="q" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Search the shop</label>
+<input id="q" type="search" placeholder="Search Pokémon, N64, Funko..." style="flex:1;min-width:0;font:500 15px 'Inter Tight',sans-serif;padding:12px 16px;border:1.5px solid #d4d4d4;border-radius:999px;background:#f6f6f6;color:#111111">
+<a href="https://www.ebay.com/str/libbysliquidationstation" style="white-space:nowrap;background:#d0021b;color:#ffffff;text-decoration:none;font-weight:800;font-size:15px;padding:12px 18px;border-radius:999px">Shop online</a>
+</div>
+</div>
+</header>
+
+<!-- hero: power on, then channels -->
+<section aria-label="Welcome" style="position:relative;overflow:hidden;background:#ffffff">
+
+<div aria-hidden="true" class="curtain" style="position:absolute;inset:0;background:#0a0a0a;z-index:3;display:flex;align-items:center;justify-content:center;overflow:hidden">
+<div class="dot" style="position:absolute;width:14px;height:14px;border-radius:50%;background:#ffffff;box-shadow:0 0 34px 12px rgba(208,2,27,.8)"></div>
+<div class="ring" style="position:absolute;width:260px;height:260px;border-radius:50%;border:3px solid #ffffff;border-top-color:transparent;border-left-color:#d0021b;box-shadow:0 0 40px rgba(208,2,27,.8)"></div>
+<div class="spark" style="--x:-420px;--y:-200px;position:absolute;width:8px;height:8px;border-radius:50%;background:#ffffff;box-shadow:0 0 14px #ffffff"></div>
+<div class="spark" style="--x:400px;--y:-220px;position:absolute;width:7px;height:7px;border-radius:50%;background:#d0021b;box-shadow:0 0 14px #d0021b"></div>
+<div class="spark" style="--x:460px;--y:140px;position:absolute;width:8px;height:8px;border-radius:50%;background:#ffffff;box-shadow:0 0 14px #ffffff"></div>
+<div class="spark" style="--x:-380px;--y:220px;position:absolute;width:7px;height:7px;border-radius:50%;background:#d0021b;box-shadow:0 0 14px #d0021b"></div>
+<div class="spark" style="--x:40px;--y:-300px;position:absolute;width:5px;height:5px;border-radius:50%;background:#ffffff;box-shadow:0 0 14px #ffffff"></div>
+<div class="spark" style="--x:-60px;--y:300px;position:absolute;width:6px;height:6px;border-radius:50%;background:#ffffff;box-shadow:0 0 14px #ffffff"></div>
+</div>
+<div aria-hidden="true" class="flash" style="position:absolute;inset:0;background:#ffffff;z-index:4;pointer-events:none"></div>
+
+<div style="position:relative;max-width:1240px;margin:0 auto;padding:64px 24px 56px">
+<div style="display:flex;flex-wrap:wrap;gap:24px;align-items:flex-end;justify-content:space-between">
+<div style="max-width:760px">
+<div class="up" style="animation-delay:2.7s;display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:800;letter-spacing:.14em;color:#d0021b;border:1.5px solid #d0021b;border-radius:999px;padding:6px 12px">BUY · SELL · TRADE · EAST WAREHAM, MA</div>
+<h1 class="logo" style="font-size:clamp(48px,7vw,96px);font-weight:900;line-height:.95;margin:18px 0 0">Every era of play.<br>One local shop.</h1>
+<p class="up" style="animation-delay:3.1s;font-size:20px;line-height:1.55;color:#444444;margin:20px 0 0;max-width:600px">Pokémon, Magic and Yu-Gi-Oh cards, video games, consoles and collectibles. See it in person, ask questions at the counter, and take it home today.</p>
+</div>
+<div class="up" style="animation-delay:3.2s;display:flex;flex-wrap:wrap;gap:12px">
+<a href="#shelves" style="white-space:nowrap;background:#111111;color:#ffffff;text-decoration:none;font-weight:800;font-size:16px;padding:16px 24px;border-radius:999px">Browse the shelves</a>
+<a href="#sell" style="white-space:nowrap;border:2px solid #d0021b;color:#d0021b;text-decoration:none;font-weight:800;font-size:16px;padding:14px 22px;border-radius:999px">Sell your stuff</a>
+</div>
+</div>
+
+<!-- channels -->
+<div id="shelves" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-top:44px">
+
+</div>
+
+<!-- selected channel -->
+<div class="up" style="animation-delay:3.7s;margin-top:16px;border:1.5px solid #e6e6e6;border-radius:24px;overflow:hidden;display:flex;flex-wrap:wrap">
+<div style="flex:1 1 420px;min-width:0;padding:32px 34px;display:flex;flex-direction:column;justify-content:center">
+<div style="font-size:13px;font-weight:800;letter-spacing:.14em;color:#d0021b">NOW PLAYING</div>
+<div id="curName" style="font-size:34px;font-weight:900;margin-top:6px;letter-spacing:-.01em"></div>
+<div id="curLong" style="font-size:18px;line-height:1.6;color:#444444;margin-top:10px"></div>
+<div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:22px">
+<a href="https://www.ebay.com/str/libbysliquidationstation" style="white-space:nowrap;background:#d0021b;color:#ffffff;text-decoration:none;font-weight:800;font-size:16px;padding:14px 22px;border-radius:999px" id="curCta"></a>
+<a href="#visit" style="white-space:nowrap;color:#111111;font-weight:700;font-size:16px;padding:14px 4px">See it in the shop →</a>
+</div>
+</div>
+<div style="flex:1 1 420px;min-width:0;height:300px;background:#ffffff;padding:20px;box-sizing:border-box;display:flex;gap:16px;align-items:center;justify-content:center">
+<img id="curImg" src="" alt="" style="flex:1 1 0;min-width:0;height:100%;object-fit:contain;display:block">
+<img id="curImg2" src="" alt="" style="flex:0 1 auto;min-width:0;height:100%;max-width:50%;aspect-ratio:1 / 1;object-fit:cover;border-radius:16px;display:block">
+</div>
+</div>
+</div>
+
+</section>
+
+<!-- trust strip -->
+<section style="border-top:1px solid #e6e6e6;border-bottom:1px solid #e6e6e6;background:#fafafa">
+<div style="max-width:1240px;margin:0 auto;padding:28px 24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px">
+<div style="display:flex;gap:14px;align-items:flex-start"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#d0021b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12l2 2 4-4"></path><circle cx="12" cy="12" r="9"></circle></svg><div><div style="font-size:17px;font-weight:800">See it before you buy</div><div style="font-size:15px;color:#555555;margin-top:2px">Every item is on a real shelf in East Wareham</div></div></div>
+<div style="display:flex;gap:14px;align-items:flex-start"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#d0021b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h11l-3-3"></path><path d="M17 17H6l3 3"></path></svg><div><div style="font-size:17px;font-weight:800">Buy, sell and trade</div><div style="font-size:15px;color:#555555;margin-top:2px">Cash for cards, games and collections</div></div></div>
+<div style="display:flex;gap:14px;align-items:flex-start"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#d0021b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h13v10H3z"></path><path d="M16 10h4l1 3v4h-5"></path><circle cx="7" cy="18" r="1.5"></circle><circle cx="18" cy="18" r="1.5"></circle></svg><div><div style="font-size:17px;font-weight:800">Ships anywhere</div><div style="font-size:15px;color:#555555;margin-top:2px">Order online, delivered to your door</div></div></div>
+<div style="display:flex;gap:14px;align-items:flex-start"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#d0021b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11a7 7 0 0114 0c0 4.8-7 11-7 11z"></path><circle cx="12" cy="10" r="2.5"></circle></svg><div><div style="font-size:17px;font-weight:800">In store pickup</div><div style="font-size:15px;color:#555555;margin-top:2px">Order online, grab it on Cranberry Hwy</div></div></div>
+</div>
+</section>
+
+<!-- about -->
+<section style="max-width:1240px;margin:0 auto;padding:96px 24px 0;display:flex;flex-wrap:wrap;gap:48px;align-items:center">
+<div style="flex:1 1 460px;min-width:0">
+<div style="font-size:13px;font-weight:800;letter-spacing:.14em;color:#d0021b">ABOUT LIBBY'S</div>
+<h2 style="font-size:clamp(36px,4.6vw,56px);font-weight:900;line-height:1.02;letter-spacing:-.02em;margin:14px 0 0">Wareham's spot for games, cards and collectibles.</h2>
+<p style="font-size:19px;line-height:1.65;color:#444444;margin:22px 0 0">Libby's is a small, local shop on Cranberry Highway that buys and sells the things people collect: Pokémon, Magic and Yu-Gi-Oh cards, video games and consoles, Funko Pops and other collectibles, and coins.</p>
+</div>
+<div style="flex:1 1 420px;min-width:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px"><div style="aspect-ratio:4 / 3;border-radius:20px;background:#ffffff;border:1.5px solid #ececec;overflow:hidden"><img src="img/nes.jpg" alt="An NES console" style="width:100%;height:100%;object-fit:contain;display:block"></div><div style="aspect-ratio:4 / 3;border-radius:20px;background:#ffffff;border:1.5px solid #ececec;overflow:hidden"><img src="img/pokemon-packs.jpg" alt="Ten current Pokémon booster packs" style="width:100%;height:100%;object-fit:contain;display:block"></div><div style="aspect-ratio:4 / 3;border-radius:20px;background:#ffffff;border:1.5px solid #ececec;overflow:hidden"><img src="img/video-games.jpg" alt="Game cases from every era, including Pokémon Red, Final Fantasy VII and Sonic Adventure" style="width:100%;height:100%;object-fit:cover;display:block"></div><div style="aspect-ratio:4 / 3;border-radius:20px;background:#ffffff;border:1.5px solid #ececec;overflow:hidden"><img src="img/gameboy-ds.jpg" alt="A Game Boy Advance SP and a Nintendo DS Lite" style="width:100%;height:100%;object-fit:contain;display:block"></div></div>
+</section>
+
+<!-- sell to us -->
+<section id="sell" style="max-width:1240px;margin:0 auto;padding:96px 24px 0">
+<div style="background:#111111;color:#ffffff;border-radius:28px;padding:48px;display:flex;flex-wrap:wrap;gap:40px;align-items:center">
+<div style="flex:1 1 400px;min-width:0">
+<div style="font-size:13px;font-weight:800;letter-spacing:.14em;color:#ff5a66">SELL TO US</div>
+<h2 style="font-size:clamp(34px,4.4vw,52px);font-weight:900;line-height:1.02;letter-spacing:-.02em;margin:12px 0 0">Turn your old stuff into cash.</h2>
+<p style="font-size:18px;line-height:1.6;color:#cfcfcf;margin:16px 0 0">Card binders, game collections, old systems, collectibles. Bring it in and get an offer on the spot.</p>
+<div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:26px">
+<a href="tel:+15086900639" style="white-space:nowrap;background:#d0021b;color:#ffffff;text-decoration:none;font-weight:800;font-size:16px;padding:15px 24px;border-radius:999px">Call (508) 690 0639</a>
+<a href="#visit" style="white-space:nowrap;border:2px solid #444444;color:#ffffff;text-decoration:none;font-weight:700;font-size:16px;padding:13px 22px;border-radius:999px">Get directions</a>
+</div>
+</div>
+<ol style="flex:1 1 360px;min-width:0;list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px">
+<li style="display:flex;gap:16px;align-items:center;border:1px solid #2e2e2e;border-radius:18px;padding:18px 20px"><span style="flex:none;font-size:28px;font-weight:900;color:#ff5a66">1</span><span style="font-size:17px;font-weight:600">Bring your cards, games or collectibles to the counter</span></li>
+<li style="display:flex;gap:16px;align-items:center;border:1px solid #2e2e2e;border-radius:18px;padding:18px 20px"><span style="flex:none;font-size:28px;font-weight:900;color:#ff5a66">2</span><span style="font-size:17px;font-weight:600">We look everything over with you</span></li>
+<li style="display:flex;gap:16px;align-items:center;border:1px solid #2e2e2e;border-radius:18px;padding:18px 20px"><span style="flex:none;font-size:28px;font-weight:900;color:#ff5a66">3</span><span style="font-size:17px;font-weight:600">Walk out with cash the same day</span></li>
+</ol>
+</div>
+</section>
+
+<!-- visit -->
+<section id="visit" style="max-width:1240px;margin:0 auto;padding:96px 24px 80px;display:flex;flex-wrap:wrap;gap:24px">
+<div style="flex:1 1 380px;min-width:0;border:1.5px solid #e6e6e6;border-radius:28px;padding:40px">
+<div style="font-size:13px;font-weight:800;letter-spacing:.14em;color:#d0021b">VISIT</div>
+<h2 style="font-size:40px;font-weight:900;letter-spacing:-.02em;margin:12px 0 18px">Come see the shelves</h2>
+<div style="display:flex;flex-direction:column;gap:14px;font-size:18px;line-height:1.5">
+<div><div style="font-size:13px;font-weight:800;letter-spacing:.1em;color:#666666">ADDRESS</div>3065 Cranberry Hwy<br>East Wareham, MA 02538</div>
+<div><div style="font-size:13px;font-weight:800;letter-spacing:.1em;color:#666666">CALL OR TEXT</div><a href="tel:+15086900639">(508) 690 0639</a></div>
+<div><div style="font-size:13px;font-weight:800;letter-spacing:.1em;color:#666666">HOURS</div>Open every day, 11 AM to 7 PM</div>
+</div>
+<a href="https://maps.google.com/maps/place//data=!4m2!3m1!1s0x89e4c7a81c37c4e1:0x3fffa36ba22682f8" style="display:inline-block;margin-top:24px;white-space:nowrap;background:#111111;color:#ffffff;text-decoration:none;font-weight:800;font-size:16px;padding:15px 24px;border-radius:999px">Get directions</a>
+</div>
+<a href="https://maps.google.com/maps/place//data=!4m2!3m1!1s0x89e4c7a81c37c4e1:0x3fffa36ba22682f8" aria-label="Open Libby's in Google Maps" style="flex:1 1 460px;min-width:0;min-height:360px;border-radius:28px;overflow:hidden;border:1.5px solid #e6e6e6;display:block;position:relative;background:#f3f3f3"><img src="img/map.jpg" alt="Map showing Libby's on Cranberry Highway in East Wareham" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block"><span style="position:absolute;left:16px;bottom:16px;background:#ffffff;color:#111111;font-weight:800;font-size:15px;padding:10px 14px;border-radius:999px;box-shadow:0 6px 18px rgba(0,0,0,.15)">Open in Google Maps →</span></a>
+</section>
+
+<footer style="border-top:1px solid #e6e6e6">
+<div style="max-width:1240px;margin:0 auto;padding:28px 24px;display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between;font-size:13px;color:#666666">
+<span style="display:inline-flex;align-items:center;gap:12px"><span style="display:inline-flex;align-items:center;background:#d0021b;color:#ffffff;border-radius:6px;padding:3px 9px 4px;font-size:14px;font-weight:900;font-style:italic">LIBBY’S</span>© 3065 Cranberry Hwy, East Wareham, MA</span>
+<button type="button" id="creditsBtn" aria-expanded="false" style="background:none;border:0;padding:0;font:inherit;font-size:13px;color:#888888;cursor:pointer;text-decoration:underline;text-underline-offset:3px">Image credits</button>
+<span id="credits" hidden style="flex-basis:100%;font-size:12px;color:#888888;line-height:1.5">Photos via Wikimedia Commons: Evan Amos (public domain and CC BY SA 3.0). Map © OpenStreetMap contributors.</span>
+</div>
+</footer>
+</div>
+<script>
+const T = [
+{ name: 'Pokémon cards', short: 'Singles, packs and more', img: 'img/pokemon-bundle.jpg', fit: 'cover', panelImg: 'img/pokemon-30th-packs.jpg', panelFit: 'contain', panelImg2: 'img/pokemon-30th-blister.jpg', alt: 'Pokémon 30th Celebration booster bundle', alt2: 'Pokémon 30th Celebration blister pack with Eevee promo card', cta: 'Shop Pokémon cards', long: 'New 30th Celebration packs and bundles, singles, and vintage sealed packs, plus Magic: The Gathering and Yu-Gi-Oh. Come dig through the binders, or bring yours in to sell.' },
+{ name: 'Video games', short: 'Carts, discs, every era', img: 'img/video-games.jpg', fit: 'cover', alt: 'Game cases from every era, including Pokémon Red, Final Fantasy VII, Sonic Adventure and Halo', cta: 'Shop video games', long: 'Cartridges and discs from the classics you rented to this year’s releases.' },
+{ name: 'Retro consoles', short: 'NES, SNES, N64 and more', img: 'img/nes.jpg', fit: 'contain', alt: 'An NES console with controllers', cta: 'Shop retro consoles', long: 'The systems you grew up on, tested and ready to plug into the TV again.' },
+{ name: 'PlayStation & Xbox', short: 'Last gen to current gen', img: 'img/playstation-xbox.jpg', fit: 'contain', alt: 'A PlayStation 4 and an Xbox One side by side', cta: 'Shop PlayStation & Xbox', long: 'PlayStation and Xbox consoles, controllers and games, from the systems you grew up on to the ones in the living room now.' },
+{ name: 'Game Boy & DS', short: 'Advance, SP, DS and more', img: 'img/gameboy-ds.jpg', fit: 'contain', alt: 'A Game Boy Advance SP next to a Nintendo DS Lite', cta: 'Shop Game Boy & DS', long: 'Game Boy Advance, SP and Nintendo DS systems, plus the games that lived in your backpack.' },
+{ name: 'Collectibles', short: 'Funko Pops, figures and more', img: 'img/collectibles.jpg', fit: 'cover', alt: 'Boxed Naruto Shippuden Funko Pop figures', cta: 'Shop collectibles', long: 'Funko Pops, figures and fan favorites from games, anime and TV. New finds hit the shelves every week, so check back often.' }
+];
+const grid=document.getElementById('shelves');
+function render(sel){
+  grid.innerHTML='';
+  T.forEach((t,i)=>{
+    const w=document.createElement('div'); w.className='up'; w.style.animationDelay=(2.9+i*0.08)+'s';
+    w.innerHTML=`<button class="tile" aria-pressed="${i===sel}" style="width:100%;text-align:left;font-family:'Inter Tight',sans-serif;color:#111111;cursor:pointer;background:#ffffff;border:2px solid #e6e6e6;border-radius:20px;padding:10px;display:flex;flex-direction:column;gap:10px"><span style="display:block;width:100%;aspect-ratio:4 / 3;border-radius:12px;background:#ffffff;overflow:hidden"><img src="${t.img}" alt="" style="width:100%;height:100%;object-fit:${t.fit};display:block"></span><span style="display:block;padding:0 6px 6px"><span style="display:block;font-size:17px;font-weight:800">${t.name}</span><span style="display:block;font-size:13px;color:#666666;margin-top:2px">${t.short}</span></span></button>`;
+    w.querySelector('button').addEventListener('click',()=>{select(i);});
+    grid.appendChild(w);
+  });
+}
+function select(sel){
+  grid.querySelectorAll('.tile').forEach((b,i)=>b.setAttribute('aria-pressed',String(i===sel)));
+  const t=T[sel];
+  document.getElementById('curName').textContent=t.name;
+  document.getElementById('curLong').textContent=t.long;
+  document.getElementById('curCta').textContent=t.cta;
+  const a=document.getElementById('curImg'); a.src=t.panelImg||t.img; a.alt=t.alt;
+  const b=document.getElementById('curImg2');
+  if(t.panelImg2){b.src=t.panelImg2;b.alt=t.alt2;b.style.display='block';} else {b.style.display='none';b.removeAttribute('src');}
+}
+render(0); select(0);
+document.getElementById('creditsBtn').addEventListener('click',e=>{const c=document.getElementById('credits');c.hidden=!c.hidden;e.currentTarget.setAttribute('aria-expanded',String(!c.hidden));});
+</script>
+</body>
+</html>
